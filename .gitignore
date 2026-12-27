@@ -1,0 +1,15 @@
+.build/
+build/
+.swiftpm/
+*.xcodeproj/xcuserdata/
+.DS_Store
+.claude/settings.local.json
+.claude/
+.env
+.env.*
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+research/
+notes/
