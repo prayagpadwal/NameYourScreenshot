@@ -2,7 +2,9 @@
 <h1 align="center">NameYourScreenshot</h1>
 <p align="center">Gives every screenshot a real name, on your Mac. A free, open source menu-bar app.</p>
 
-<!-- Demo video goes here (added when the repo is published). -->
+https://github.com/user-attachments/assets/fe4ae4fc-903f-4734-94ce-5db1d7d34e40
+
+<p align="center"><sub>🔊 GitHub starts videos muted. Click the speaker to hear it.</sub></p>
 
 Take a screenshot as usual. Moments later, `Screenshot 2026-12-26 at 9.41.07 AM.png` is called
 `Juniper Bakery Order.png`, and a small note under the menu-bar icon offers to undo it.
